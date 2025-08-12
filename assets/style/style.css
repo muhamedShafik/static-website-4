@@ -1,0 +1,214 @@
+*{
+    margin: 0%;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    animation-name: example;
+    animation-duration: 4s;
+}
+@keyframes example{
+    from{background-color: black;}
+    to{background-color: white;}
+}
+.navs{
+    margin-top: 30px;
+   
+}
+
+.navs a{
+    margin-right: 32px;
+   text-decoration: none;
+   color: black;
+   letter-spacing: 2px;
+   font-family: sans-serif;
+   font-weight: 600;
+  
+}
+#select{
+    margin-right: 30px;
+    letter-spacing: 2px;
+     font-family: sans-serif;
+   font-weight: 600;
+}
+.navimg{
+    width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  overflow-y: hidden;
+  
+}
+
+
+
+/* content */
+
+
+.content{
+    position: relative;
+    background-color: rgb(225, 221, 221);
+    overflow-y: hidden;
+}
+
+.home{
+    display: flex;
+    background-color:#0000008F;
+    margin:0 auto;
+   margin-top: 20px;
+    width: 200px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.home a{
+    text-decoration: none;
+    color: white;
+    font-family: serif;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 25px 25px 25px 25px ;
+   
+    
+
+}
+.frame{
+    margin-left: 180px;
+    margin-top: 30px;
+    margin-bottom: 90px;
+}
+
+
+/* section 2 */
+
+
+.blue{
+    display: flex;
+    justify-content: space-around;
+    height: 100px;
+    align-items: center;
+    background-color: rgb(37, 37, 140);
+    width: 1120px;
+    margin-left: 180px;
+    /* margin-top: 90px; */
+    margin-bottom: 30px;
+}
+.blue h1{
+    color: aliceblue;
+    font-family: sans-serif;
+    font-weight: 900;
+    letter-spacing: -2;
+}
+.blue button{
+  background-color: rgb(37, 37, 140);
+  border: white solid 1px ;
+  color: aliceblue;
+  width: 270px;
+  padding: 11px;
+  border-radius: 70px;
+  letter-spacing: 2px;
+  font-size: 16px;
+  font-weight: 900;
+}
+.fanta{
+    display: flex;
+    width: 100%;
+    margin-left: 200px;
+    margin-top: 150px;
+    margin-bottom: 70PX;
+    
+}.fanta img{
+    margin-right: 42px;
+}
+.fanta-text h1{
+    margin-bottom: 12px;
+    margin-top: 60px;
+     color: rgb(7, 45, 78);
+    font-family: sans-serif;
+    font-weight: 900;
+    letter-spacing: 0px;
+    
+}
+#two{
+  
+    background-color: rgb(225, 221, 221);;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+ 
+    
+
+.fanta-text p{
+    margin-bottom: 40px;
+    font-size: 22px;
+    font-family: sans-serif;
+}
+.btn1{
+      background-color: rgb(245, 245, 246);
+  border:rgb(7, 45, 78)2px solid;
+  color: rgb(7, 45, 78);
+  width: 270px;
+  padding: 11px;
+  border-radius: 70px;
+  letter-spacing: 2px;
+  font-size: 16px;
+  font-weight: 900;
+}
+.orange{
+    background-color: orangered;
+    margin-bottom: 80PX;
+    
+     
+    
+}
+
+
+.orange h1{
+    color: rgb(7, 45, 78);
+}
+.icon img{
+    margin-right: 12px;
+}
+.footer{
+    background-color: black;
+    height:600px;
+    overflow-y: hidden;
+}
+.footer-head{
+    width: 80%;
+    margin-left: 180px;
+    margin-top: 40px;
+    padding-bottom: 30px;
+    border-bottom: white 1px solid;
+}
+.child-1 h3{
+    color: rgb(255, 255, 255);
+    line-height: 40px;
+}
+
+.child{
+    display: flex;
+    width: 80%;
+     border-bottom:white 1px solid ;
+     margin-left: 170px;
+    
+    
+}
+.child-1{
+    width: 120px;
+    margin-left: 40px;
+    margin-top: 90px;
+    text-align: start;
+    margin-bottom: 32px;
+   
+}
+.n{
+    margin-top: 100px;
+    margin-left: 520px;
+}
+#para{
+    color: white;
+    text-align: end;
+    margin-top: 60px;
+    margin-right: 130px;
+}
